@@ -9,6 +9,6 @@ The package is still in its experimental phase.
 My goal now is to:
 - implement `GraphQL` to optimize pulling of stats,
 - improve `team` setting
-- prepare good documentation for user.
+- prepare good `documentation` for user.
 
  
