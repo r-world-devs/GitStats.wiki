@@ -7,8 +7,10 @@ The package is still in its experimental phase.
 ## What is going on now
 
 My goal now is to:
-- implement `GraphQL` to optimize pulling of stats,
-- improve setting of `team`,
+- make major class refactor to reflect making use of different engines (REST and GraphQL),
 - prepare good `documentation` for user.
 
+## Recent changes
+- implementation of `GraphQL` to optimize pulling of stats,
+- adding `setup_preferences()` function to manage search parameters for `gitstats`.
  
