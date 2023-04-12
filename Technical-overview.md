@@ -2,7 +2,7 @@
 
 ## Git Platform
 
-Role of this class is to manage different Git Platforms - GitHub and GitLab.
+Role of this class is to manage different Git Platforms - `GitHub` and `GitLab`.
 
 ## Engine
 
