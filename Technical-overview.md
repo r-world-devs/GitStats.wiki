@@ -1,4 +1,4 @@
-`gitstats` is written in the R6 OOP paradigm.
+`gitstats` is written with the use of R6.
 
 ## Git Platform
 
