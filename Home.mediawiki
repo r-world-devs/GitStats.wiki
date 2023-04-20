@@ -13,4 +13,7 @@ My goal now is to:
 ## Recent changes
 - implementation of `GraphQL` to optimize pulling of stats,
 - adding `setup_preferences()` function to manage search parameters for `gitstats`.
- 
+
+## What is still to be done
+- add getting files and users
+- repair `storage` functionality 
