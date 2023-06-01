@@ -5,15 +5,13 @@ Nice to see you here - if you are interested in what is going on with the projec
 The package is still in its experimental phase.
 
 ## What is going on now
-
 My goal now is to:
-- make major class refactor to reflect making use of different engines (REST and GraphQL),
-- prepare good `documentation` for user.
+- apply `GraphQL` based methods for `GitLab` repos,
+- switching to `REST` Engine in case `GraphQL` fails for pulling repos (a 502 Bad Gateway problem),
 
 ## Recent changes
-- implementation of `GraphQL` to optimize pulling of stats,
-- adding `setup_preferences()` function to manage search parameters for `gitstats`.
+- implementation of `GraphQL` Engine for GitHub to optimize pulling of stats,
+- adding `setup_preferences()` function to manage search parameters for `GitStats`,
 
 ## What is still to be done
-- add getting files and users
-- repair `storage` functionality 
+- add `Storage` functionality 
