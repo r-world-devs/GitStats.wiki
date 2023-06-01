@@ -1,6 +1,6 @@
 `gitstats` is written with the use of R6.
 
-## Git Platform
+## Git Host
 
 Role of this class is to manage different Git Platforms - `GitHub` and `GitLab` and handle which engines should be used when performing specific tasks, such as pulling repositories or commits.
 
@@ -8,7 +8,7 @@ For example GitHub's GraphQL handles pulling commits but in case of GitLab only 
 
 There are even more complicated cases - e.g. although GitLab's GraphQL handles pulling repositories, contributors stats have to be pulled with the use of REST.
 
-## Engine
+## Engines
 
-`gitstats` is making use of REST and GraphQL APIs. Methods coordinating (retrieving, formatting_ responses from requests from different APIs are managed by `Engine` classes (basically `RestEngine` and `GraphQLEngine`).
+`GitStats` is making use of REST and GraphQL APIs. Methods coordinating (retrieving, formatting responses from requests from different APIs are managed by `Engine` classes (basically `RestEngine` and `GraphQLEngine`).
 
